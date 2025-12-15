@@ -1,0 +1,14 @@
+C:\Users\Usuario\source\repos\Pila y cola, lista enlazada\bin\Debug\net8.0\Pila y cola, lista enlazada.exe
+C:\Users\Usuario\source\repos\Pila y cola, lista enlazada\bin\Debug\net8.0\Pila y cola, lista enlazada.deps.json
+C:\Users\Usuario\source\repos\Pila y cola, lista enlazada\bin\Debug\net8.0\Pila y cola, lista enlazada.runtimeconfig.json
+C:\Users\Usuario\source\repos\Pila y cola, lista enlazada\bin\Debug\net8.0\Pila y cola, lista enlazada.dll
+C:\Users\Usuario\source\repos\Pila y cola, lista enlazada\bin\Debug\net8.0\Pila y cola, lista enlazada.pdb
+C:\Users\Usuario\source\repos\Pila y cola, lista enlazada\obj\Debug\net8.0\Pila y cola, lista enlazada.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\source\repos\Pila y cola, lista enlazada\obj\Debug\net8.0\Pila y cola, lista enlazada.AssemblyInfoInputs.cache
+C:\Users\Usuario\source\repos\Pila y cola, lista enlazada\obj\Debug\net8.0\Pila y cola, lista enlazada.AssemblyInfo.cs
+C:\Users\Usuario\source\repos\Pila y cola, lista enlazada\obj\Debug\net8.0\Pila y cola, lista enlazada.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\source\repos\Pila y cola, lista enlazada\obj\Debug\net8.0\Pila y cola, lista enlazada.dll
+C:\Users\Usuario\source\repos\Pila y cola, lista enlazada\obj\Debug\net8.0\refint\Pila y cola, lista enlazada.dll
+C:\Users\Usuario\source\repos\Pila y cola, lista enlazada\obj\Debug\net8.0\Pila y cola, lista enlazada.pdb
+C:\Users\Usuario\source\repos\Pila y cola, lista enlazada\obj\Debug\net8.0\Pila y cola, lista enlazada.genruntimeconfig.cache
+C:\Users\Usuario\source\repos\Pila y cola, lista enlazada\obj\Debug\net8.0\ref\Pila y cola, lista enlazada.dll

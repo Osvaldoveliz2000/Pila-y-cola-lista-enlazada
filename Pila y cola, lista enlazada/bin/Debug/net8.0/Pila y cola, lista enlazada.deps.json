@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Pila y cola, lista enlazada/1.0.0": {
+        "runtime": {
+          "Pila y cola, lista enlazada.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Pila y cola, lista enlazada/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
